@@ -1,6 +1,5 @@
 
 ---
-name: requirements-structuring-documentation
 description: Converts unstructured stakeholder notes into structured Business Analysis documentation, including user stories, Gherkin acceptance criteria, requirement classification, and risks, gaps, and open questions.
 ---
 
